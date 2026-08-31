@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="menu container">
+            <a href="#" class="logo"> Logo</a>
+            <input type="checkbox" id="menu">
+
+            <nav class="navbar">
+                <ul>
+                    <li> <a href="#">inicio</a> </li>
+                    <li> <a href="#">servicios</a> </li>
+                    <li> <a href="#">productos</a> </li>
+                    <li> <a href="#">contactos</a> </li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="header-content container">
+            <h1>Tienda</h1>
+            <p>descripcion</p>
+        </div>
+    </header>
+    
+
+    
+    <div class="filtros">
+        
+        <label for="categoria">Categoría:</label>
+
+        <select id="categoria">
+            <option value="todas">Todas</option>
+        </select>
+
+    </div>
+
+    <button id="abrir-carrito" class="btn-1">Carrito</button>
+
+    <section class="tienda" >
+
+        <div class="tienda-content container">
+            <h2>contenido</h2>
+            <p>descripcion</p>
+            <div class="tienda-group" id="productos"></div>
+            <!--<a href="#" class="btn-1">Subir</a>-->
+        </div>
+
+        <div class="modal" id="modal" >
+
+            <div class="modal-content">
+
+                <span class="cerrar">&times;</span>
+
+                <img id="modal-img" src="" alt="">
+
+                <h2 id="modal-titulo"></h2>
+
+                <p id="modal-descripcion"></p>
+
+                <p id="modal-categoria"></p>
+
+                <p id="modal-precio"></p>
+                
+                <button id="btn-carrito">Agregar al carrito</button>
+            </div>
+
+        </div>
+
+
+        <div id="carrito" class="carrito">
+
+            <span id="cerrar-carrito">&times;</span>
+
+            <div class="carrito-header">
+
+                <h2>Carrito</h2>
+
+            </div>
+
+            <div id="lista-carrito"></div>
+
+            <div class="carrito-footer">
+
+                <h3 id="total">$0</h3>
+
+                <button class="btn-final">Finalizar compra</button>
+
+            </div>
+
+        </div>
+        
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
